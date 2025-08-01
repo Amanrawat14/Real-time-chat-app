@@ -12,7 +12,6 @@ import { useEffect } from "react";
 import { serverUrl } from "./main";
 import { setOnlineUser, setSocket } from "./redux/userSlice";
 
-PS C:\Users\Anoop\Music\-RealTime_ChatApp> git comit -m "first commit"
 
 function App() {
   GetCurrentUser();
