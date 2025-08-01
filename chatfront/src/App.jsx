@@ -12,6 +12,9 @@ import { useEffect } from "react";
 import { serverUrl } from "./main";
 import { setOnlineUser, setSocket } from "./redux/userSlice";
 
+PS C:\Users\Anoop\Music\-RealTime_ChatApp> 
+PS C:\Users\Anoop\Music\-RealTime_ChatApp> git add .
+
 function App() {
   GetCurrentUser();
   GetOtherUsers();
